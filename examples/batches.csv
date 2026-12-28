@@ -1,0 +1,3 @@
+batch_id,bird_type,placed_date,placed_count,chick_cost_total,other_cost_total,feed_stock_kg,closing_count,sale_date,sale_count,sale_weight_kg,sale_price_per_kg,egg_price_each
+B-101,broiler,2026-11-20,500,30000,8000,0,0,2026-12-24,480,816,175,
+L-201,layer,2026-09-01,300,3000,1500,120,299,,0,,,13
