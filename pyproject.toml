@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "poultry-batch-guard"
+version = "0.1.0"
+description = "Offline poultry batch audit: FCR, mortality, cost per kg/egg and record-quality checks from CSV"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+dependencies = []
+
+[project.scripts]
+poultry-batch-guard = "poultry_batch_guard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["poultry_batch_guard*"]
